@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа №132</title>
+    <style>
+        /* Основні стилі для всіх сторінок */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            margin: 0 auto;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #45a049;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Головна сторінка (index.html) -->
+    <div id="home">
+        <header>
+            <h1>Школа №132</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#about">Про школу</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Ласкаво просимо до нашої школи!</h2>
+            <p>Ми раді вітати вас на сайті нашої школи. Тут ви знайдете всю інформацію про наш навчальний заклад.</p>
+        </main>
+            <img src="123.jpg" alt="Фото школи">
+
+    </div>
+
+    <!-- Сторінка Про школу (about.html) -->
+    <div id="about" style="display: none;">
+        <header>
+            <h1>Школа №1</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#about">Про школу</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Історія нашої школи</h2>
+            <p>Школа №132 була заснована в 1965 році і з того часу невпинно розвивається, забезпечуючи високоякісну освіту для дітей різного віку. Ми пишаємося нашими традиціями, досвідом і новаторським підходом до навчання. За роки існування школа стала важливим освітнім осередком для кількох поколінь учнів, активно працюючи над створенням комфортних умов для розвитку та навчання кожної дитини.</p>
+
+            <h3>Наші напрямки діяльності:</h3>
+            <ul>
+                <li>Спортивні гуртки</li>
+                <li>Музичне мистецтво</li>
+                <li>ІТ та програмування</li>
+                <li>Технічні науки</li>
+                <li>Художня творчість і дизайн</li>
+            </ul>
+
+            <h3>Наші досягнення</h3>
+            <p>Школа №132 має численні нагороди на всеукраїнських олімпіадах, конкурсах та змаганнях. Наші учні стабільно демонструють високі результати з математики, фізики, інформатики та інших дисциплін. Ми також активно підтримуємо учнів у спортивних досягненнях — наші команди неодноразово ставали переможцями на різних спортивних турнірах.</p>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Школа №132</p>
+        </footer>
+    </div>
+
+    <!-- Сторінка Контакти (contact.html) -->
+    <div id="contact" style="display: none;">
+        <header>
+            <h1>Школа №132</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#about">Про школу</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Контакти</h2>
+            <p>Адреса: м. Київ, проспект Академіка Глушкова, 28.</p>
+            <p>Телефон: +38 (044) 526-71-69, 526-64-32.</p>
+            <p>Електронна пошта: 132school@ukr.net.</p>
+
+            <h3>Залиште повідомлення</h3>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+
+        </main>
+
+    </div>
+
+    <script>
+        // Перемикання між сторінками
+        document.querySelectorAll("a").forEach(function(link) {
+            link.addEventListener("click", function(e) {
+                e.preventDefault();
+                const target = link.getAttribute("href").substring(1);
+                document.querySelectorAll("div").forEach(function(section) {
+                    section.style.display = "none";
+                });
+                document.getElementById(target).style.display = "block";
+            });
+        });
+
+        // За замовчуванням показуємо головну сторінку
+        document.getElementById("home").style.display = "block";
+    </script>
+</body>
+</html>
